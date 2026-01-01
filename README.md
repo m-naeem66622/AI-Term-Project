@@ -27,13 +27,12 @@ The dataset is treated as **binary classification**:
 │   ├── phase2_confusion_matrix.png
 │   ├── phase2_metrics.csv
 │   └── phase2_nb_vs_tree.csv
-├── Phase1.py
-├── Phase1_notebook.py
+├── Phase-1.md
 ├── Phase1_notebook.ipynb
 ├── Phase-2.md
-├── Phase2_notebook.py
 ├── Phase2_notebook.ipynb
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
 ---
